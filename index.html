@@ -1362,7 +1362,7 @@ function attachStockfish19(url) {
 }
 
 (async function probeStockfish19() {
-  const names = ['stockfish-19.js', 'stockfish-19.wasm.js', 'stockfish19.js'];
+  const names = ['stockfish-19.js', 'stockfish-19.wasm'];
   for (const file of names) {
     try {
       const res = await fetch(file, { method: 'HEAD' });
